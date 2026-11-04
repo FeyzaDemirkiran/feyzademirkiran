@@ -60,15 +60,6 @@
 
 ---
 
----
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=feyzademirkiran&show_icons=true&theme=radical" alt="stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=feyzademirkiran&layout=compact&theme=radical" alt="langs"/>
-</p>
-
----
 
 <p align="center">🚀 The only way to do great work is to love what you do!</p>
