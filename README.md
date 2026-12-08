@@ -1,7 +1,7 @@
 <h1 align="center"> Hi, I'm Feyza 👋! </h1>
 <p align="center">
   <i>A passionate developer with a background in SAP, Web design and mobile applications.</i><br/>
-  🎓 Computer Engineer graduate from <b>Beykent Univercity</b> (GPA: 3.00)
+  🎓 Computer Engineer graduate from <b>Istanbul Beykent Univercity</b> (GPA: 3.00)
 </p>
 
 ---
